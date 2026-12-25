@@ -1,3 +1,10 @@
+## 25/12/2026 — Fuera del tablero
+
+- Nueva portada y tres retos diarios; búho original y mapa histórico gallego.
+- Banco Lichess CC0, validación de jugadas completa, blanca/negra según posición.
+- Coordenadas copiables y desvío discreto; giro del alfil dorado al resolver el reto final.
+- Misma URL de producción; versión anterior archivada para reversión.
+
 # CHANGELOG — Follow Your Dreams Digital Experience
 
 ## v1.0 RC1
